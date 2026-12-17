@@ -1,3 +1,5 @@
+# Practice Docker - checked with Open AI how to build a Docker image from a Dockerfile
+
 # Stage 1: Build Stage
 FROM node:22.14-slim AS builder
 
